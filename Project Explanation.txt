@@ -1,0 +1,9 @@
+Project Explanation
+
+This project builds a classification model using the Iris dataset. The
+dataset contains flower measurements like sepal and petal length.
+
+Steps: - Load dataset from sklearn - Split into training and testing
+data - Train Decision Tree model - Predict results - Evaluate accuracy
+
+The model achieves around 95% accuracy.
